@@ -1,0 +1,4 @@
+timestamp,hostname,user,process_name,destination_ip,destination_port,protocol,action,notes
+2026-06-02T08:41:28Z,WIN-MKT-024,marketing_user,certutil.exe,198.51.100.77,80,HTTP,Allowed,External download destination
+2026-06-02T08:42:20Z,WIN-MKT-024,marketing_user,update.exe,203.0.113.45,443,HTTPS,Allowed,Suspicious outbound connection
+2026-06-02T08:47:51Z,WIN-MKT-024,marketing_user,update.exe,203.0.113.45,443,HTTPS,Allowed,Repeated beacon-like activity

